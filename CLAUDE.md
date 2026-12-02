@@ -120,4 +120,4 @@ Keep `_PFS_TONE_COMBINING` and `_POJ_TONE_COMBINING` as separate constants — c
 
 ## License
 
-CC BY-NC-SA 3.0 Taiwan (data). The Python implementation in `script/scraper.py` is independent code; `lib/KonvertToPOJ` is GPL-3.0 reference, not invoked at runtime.
+CC BY-NC-SA 3.0 Taiwan (data). The Python implementation in `script/scraper.py` is independent code; `lib/KonvertToPOJ` is an Apache 2.0 reference, not invoked at runtime.
